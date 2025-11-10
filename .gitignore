@@ -1,0 +1,2 @@
+# Avoid the env file that contains sensitive info
+.env
